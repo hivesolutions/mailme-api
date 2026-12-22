@@ -18,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * Bumped `actions/checkout` to v6 in CI workflows
 * Switched the deploy workflow to build distributions with `python -m build`
 * Python release candidate removed from the continuous integration pipeline
+* Latest version of the checkout action in the CI workflows
 
 ### Fixed
 
