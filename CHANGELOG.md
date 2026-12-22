@@ -17,6 +17,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * Narrowed the `mode` field type to `Literal["markdown", "html", "auto"]`
 * Bumped `actions/checkout` to v6 in CI workflows
 * Switched the deploy workflow to build distributions with `python -m build`
+* Python release candidate removed from the continuous integration pipeline
 
 ### Fixed
 
